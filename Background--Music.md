@@ -7,6 +7,6 @@
 # Gameplay
 - Once you run the game, the background music starts playing.
 - There is the sound toggle on/off button in the setting page
-   ->The setting page can be access from the character screen menu which pops up when you press "esc" key.
+-> The setting page can be access from the character screen menu which pops up when you press "esc" key.
 - Volume slider can be accessed from the battle screen. You c an increase or decrease the volume by using the slider.
  
