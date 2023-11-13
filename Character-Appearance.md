@@ -3,7 +3,7 @@
 
 # Game Play
 
-- The character appearance changing option is on the top left corner of the screen. Once, you click on it, it displays three different options to choose from. 
+- The `character appearance` changing option is on the top left corner of the screen. Once, you click on it, it displays three different options to choose from. 
 
 # Implementation
 
