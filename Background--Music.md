@@ -1,9 +1,9 @@
-#Menu
+# Menu
 -There is an option to toggle background music on and off in the character screen.
 -When game opens, the background music starts playing.
 -There is a volume slide to either increase or decrease the volume which is in the battle screen.
 
-#Gameplay
+# Gameplay
 - Once you run the game, the background music starts playing.
 - There is the sound toggle on/off button in the setting page
    -The setting page can be access from the character screen menu which pops up when you press "esc" key.
