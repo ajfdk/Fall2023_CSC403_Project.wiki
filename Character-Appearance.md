@@ -13,4 +13,6 @@ The following files were modified for this implementation:
 - frmlvldesigner
 - resourcesdesigner
 - resource.rex
+
+- charactericon_Click() function is called to drop the menu that allows to select the character appearance.
  
