@@ -9,4 +9,10 @@
 - There is the sound toggle on/off button in the setting page
 - The setting page can be access from the character screen menu which pops up when you press `esc` key.
 - Volume slider can be accessed from the battle screen. You can increase or decrease the volume by using the slider.
+
+ToggleBackgroungMusic() function is used to toggle sound on/off
+StartBackgroundMusic() function is called to start playing the background music.
+trackBarVolume_Scroll function adjust playback volume on slider change.
+
+
  
